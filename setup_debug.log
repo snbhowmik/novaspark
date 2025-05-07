@@ -1,0 +1,32 @@
+[2025-05-07 11:42:03] DEBUG: Starting workstation provisioning...
+[2025-05-07 11:42:03] INFO:  Hostname: devbox
+[2025-05-07 11:42:03] INFO:  Running hardware inventory scan
+[2025-05-07 11:42:04] DEBUG: Executing: sudo dmidecode --type 1
+
+# dmidecode 3.5
+Getting SMBIOS data from sysfs.
+SMBIOS 3.6.0 present.
+
+Handle 0x0001, DMI type 1, 27 bytes
+System Information
+	Manufacturer: Dell Inc.
+	Product Name: Latitude 5540
+	Version: Not Specified
+	Serial Number: GH7TRK-FL4G-F4K3
+	UUID: deadbeef-1337-4242-aaaa-c0ffee000000
+	Wake-up Type: Power Switch
+	SKU Number: 0A3F
+	Family: Latitude
+
+[2025-05-07 11:42:04] INFO:  Hardware scan complete — asset tagged
+[2025-05-07 11:42:05] INFO:  CPU: Intel Core i7-1365U
+[2025-05-07 11:42:05] INFO:  OS: Ubuntu 22.04 LTS (6.5.0-generic)
+[2025-05-07 11:42:05] INFO:  Installing Node.js v20.11.0
+[2025-05-07 11:42:18] INFO:  Installing PostgreSQL 16
+[2025-05-07 11:42:31] INFO:  Installing Redis 7.2
+[2025-05-07 11:42:35] DEBUG: Setting up SSH keys...
+[2025-05-07 11:42:35] INFO:  BIOS: Dell A12 [03/15/2024]
+[2025-05-07 11:42:35] DEBUG: Network interfaces:
+[2025-05-07 11:42:35] INFO:    eth0: aa:bb:cc:dd:ee:ff
+[2025-05-07 11:42:35] INFO:    wlan0: 11:22:33:44:55:66
+[2025-05-07 11:42:36] INFO:  Provisioning complete. Ready for development.

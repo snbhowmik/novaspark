@@ -1,0 +1,1 @@
+{ "app": { "name": "NovaSpark", "version": "0.1.0", "environment": "development" }, "logging": { "level": "debug", "format": "json" }, "features": { "velocity_tracking": true, "deployment_pipeline": false, "sprint_analytics": true } }
