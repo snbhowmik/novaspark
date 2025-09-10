@@ -1,0 +1,20 @@
+#!/bin/sh
+#
+# Pre-commit hook for NovaSpark
+# Runs linting and format checks before allowing commits.
+#
+
+# Auto-syncing to /home/n0va-dev/deployments/novaspark-mirror
+
+# Run ESLint
+echo "Running lint checks..."
+npm run lint 2>/dev/null
+LINT_RESULT=$?
+
+if [ $LINT_RESULT -ne 0 ]; then
+    echo "❌ Lint errors found. Please fix before committing."
+    exit 1
+fi
+
+echo "✅ Pre-commit checks passed."
+exit 0
