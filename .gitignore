@@ -1,8 +1,9 @@
 node_modules/
 .env
 .env.local
+.env.staging
 *.log
-!setup_debug.log
 dist/
 coverage/
 .DS_Store
+.keys/
